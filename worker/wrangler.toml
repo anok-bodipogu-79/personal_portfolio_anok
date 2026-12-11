@@ -1,0 +1,9 @@
+# Optional: deploy the AI assistant with the Wrangler CLI instead of the dashboard.
+name = "ask-anok"
+main = "assistant-worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://YOUR-SITE-ORIGIN"   # e.g. https://anok-bodipogu-79.github.io (no trailing slash)
+# GEMINI_MODEL = "gemini-3.5-flash"        # optional: use a current model id from Google AI Studio
+# Add the key as a secret:  npx wrangler secret put GEMINI_API_KEY
